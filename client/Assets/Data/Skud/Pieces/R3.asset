@@ -12,11 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ce2de788f3f8c94e9c0c9a721afb11c, type: 3}
   m_Name: R3
   m_EditorClassIdentifier: Assembly-CSharp::Piece
-  tileType: 1
+  pieceType: 1
   movement: 3
   harmonies:
   - {fileID: 11400000, guid: 0412676fc2cbb5248a3da716f617b2a7, type: 2}
   - {fileID: 11400000, guid: 9d14612b7877caa4ab30a2005b6d9923, type: 2}
   clash: {fileID: 11400000, guid: b97d5ec2e02672b4aab3263530c12bc7, type: 2}
-  tags: []
+  tags:
+  - flower
   power: {fileID: 0}

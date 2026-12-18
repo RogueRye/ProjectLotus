@@ -12,5 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ce2de788f3f8c94e9c0c9a721afb11c, type: 3}
   m_Name: Wheel
   m_EditorClassIdentifier: Assembly-CSharp::Piece
-  possibleMoves: []
+  pieceType: 2
+  movement: 0
+  harmonies:
+  - {fileID: 0}
+  - {fileID: 0}
+  clash: {fileID: 0}
+  tags: []
   power: {fileID: 0}

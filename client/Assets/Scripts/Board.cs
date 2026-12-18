@@ -3,7 +3,7 @@
 [System.Serializable]
 public class Board
 {
-    private List<Tile> _tiles;
+    private List<Tile> _tiles = new();
     public List<Tile> Tiles => _tiles;    
     
     private Tile[] _gates = new Tile[4];
