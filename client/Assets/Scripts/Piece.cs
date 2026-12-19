@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.Serialization;
 
 [CreateAssetMenu(menuName = "Scriptable Objects/Piece")]
 public class Piece : ScriptableObject
